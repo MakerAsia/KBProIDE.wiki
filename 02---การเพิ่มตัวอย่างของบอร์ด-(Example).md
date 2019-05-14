@@ -1,1 +1,0 @@
-![](/MakerAsia/KBProIDE/raw/master/docs/images/example-structure.png)
