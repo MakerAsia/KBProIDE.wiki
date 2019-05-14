@@ -1,3 +1,3 @@
 Welcome to the KBProIDE wiki!
 
-![](/docs/images/kbide-mac.png)
+![](/KBProIDE/docs/images/kbide-mac.png)
