@@ -1,0 +1,1 @@
+![img](docs/images/kb-ide-mac.png)
