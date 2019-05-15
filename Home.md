@@ -19,3 +19,10 @@
 ## ปรับแต่งธีม สีของโปรแกรม
 ![](/MakerAsia/KBProIDE/raw/master/docs/images/setting2.PNG)
 ![](/MakerAsia/KBProIDE/raw/master/docs/images/setting3.PNG)
+
+
+
+[1. การติดตั้ง KBProIDE](https://github.com/MakerAsia/KBProIDE/wiki/1.---การติดตั้ง-KBProIDE)
+2. การเรียกใช้งานโปรแกรมตัวอย่าง
+3. การแฟลชโปรแกรม
+4.การใช้งานตัวโน็ต บน KBIDE
