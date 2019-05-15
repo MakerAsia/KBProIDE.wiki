@@ -21,6 +21,7 @@
 ![](/MakerAsia/KBProIDE/raw/master/docs/images/setting3.PNG)
 
 
+# เรียนรู้เพิ่มเติม
 
 1. [การติดตั้ง KBProIDE](https://github.com/MakerAsia/KBProIDE/wiki/1.---การติดตั้ง-KBProIDE)
 2. [การเรียกใช้งานโปรแกรมตัวอย่าง](https://github.com/MakerAsia/KBProIDE/wiki/2.--การเรียกใช้งานโปรแกรมตัวอย่าง)
