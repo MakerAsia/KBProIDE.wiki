@@ -24,5 +24,5 @@
 
 1. [การติดตั้ง KBProIDE](https://github.com/MakerAsia/KBProIDE/wiki/1.---การติดตั้ง-KBProIDE)
 2. [การเรียกใช้งานโปรแกรมตัวอย่าง](https://github.com/MakerAsia/KBProIDE/wiki/2.--การเรียกใช้งานโปรแกรมตัวอย่าง)
-3. การแฟลชโปรแกรม
-4. การใช้งานตัวโน็ต บน KBIDE
+3. [การแฟลชโปรแกรม](https://github.com/MakerAsia/KBProIDE/wiki/3.-การแฟลชโปรแกรม)
+4. [การใช้งานตัวโน็ต บน KBIDE](https://github.com/MakerAsia/KBProIDE/wiki/4.การใช้งานตัวโน็ต-บน-KBIDE)
